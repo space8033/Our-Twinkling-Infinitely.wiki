@@ -1,1 +1,1 @@
-Welcome to the Our-Twinkling-Infinitely wiki!
+Our-Twinkling-Infinitely (OTI) 미니 프로젝트
